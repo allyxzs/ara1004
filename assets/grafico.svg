@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540">
+<rect width="960" height="540" fill="#120e24"/>
+<text x="80" y="42" font-family="sans-serif" font-size="24" font-weight="700" fill="#ede9fe">ARA 1004 River Lab — demo hydrographs</text>
+<text x="80" y="64" font-family="sans-serif" font-size="13" fill="#a79fc7">Violet Creek (fictional) · same river, four rainfall experiments · Q (m3/s) over 24 h</text>
+<line x1="80" y1="470.0" x2="920" y2="470.0" stroke="#2c2450" stroke-width="1"/>
+<text x="70" y="474.0" font-family="sans-serif" font-size="12" fill="#a79fc7" text-anchor="end">0</text>
+<line x1="80" y1="370.0" x2="920" y2="370.0" stroke="#2c2450" stroke-width="1"/>
+<text x="70" y="374.0" font-family="sans-serif" font-size="12" fill="#a79fc7" text-anchor="end">17</text>
+<line x1="80" y1="270.0" x2="920" y2="270.0" stroke="#2c2450" stroke-width="1"/>
+<text x="70" y="274.0" font-family="sans-serif" font-size="12" fill="#a79fc7" text-anchor="end">35</text>
+<line x1="80" y1="170.0" x2="920" y2="170.0" stroke="#2c2450" stroke-width="1"/>
+<text x="70" y="174.0" font-family="sans-serif" font-size="12" fill="#a79fc7" text-anchor="end">52</text>
+<line x1="80" y1="70.0" x2="920" y2="70.0" stroke="#2c2450" stroke-width="1"/>
+<text x="70" y="74.0" font-family="sans-serif" font-size="12" fill="#a79fc7" text-anchor="end">70</text>
+<text x="80.0" y="494" font-family="sans-serif" font-size="12" fill="#a79fc7" text-anchor="middle">0h</text>
+<text x="290.0" y="494" font-family="sans-serif" font-size="12" fill="#a79fc7" text-anchor="middle">6h</text>
+<text x="500.0" y="494" font-family="sans-serif" font-size="12" fill="#a79fc7" text-anchor="middle">12h</text>
+<text x="710.0" y="494" font-family="sans-serif" font-size="12" fill="#a79fc7" text-anchor="middle">18h</text>
+<text x="920.0" y="494" font-family="sans-serif" font-size="12" fill="#a79fc7" text-anchor="middle">24h</text>
+<polyline fill="none" stroke="#8b7bb8" stroke-width="3" stroke-linejoin="round" points="80.0,300.1 115.0,300.1 150.0,300.1 185.0,300.1 220.0,300.1 255.0,300.1 290.0,300.1 325.0,300.1 360.0,300.1 395.0,300.1 430.0,300.1 465.0,300.1 500.0,300.1 535.0,300.1 570.0,300.1 605.0,300.1 640.0,300.1 675.0,300.1 710.0,300.1 745.0,300.1 780.0,300.1 815.0,300.1 850.0,300.1 885.0,300.1 920.0,300.1"/>
+<rect x="700" y="92" width="18" height="5" fill="#8b7bb8"/><text x="726" y="96" font-family="sans-serif" font-size="13" fill="#ede9fe">dry — peak 29.7 m3/s</text>
+<polyline fill="none" stroke="#38bdf8" stroke-width="3" stroke-linejoin="round" points="80.0,300.1 115.0,294.6 150.0,285.8 185.0,279.3 220.0,276.2 255.0,275.9 290.0,277.5 325.0,280.2 360.0,283.3 395.0,286.3 430.0,289.1 465.0,291.5 500.0,293.5 535.0,295.1 570.0,296.3 605.0,297.3 640.0,298.1 675.0,298.6 710.0,299.0 745.0,299.4 780.0,299.6 815.0,299.7 850.0,299.9 885.0,299.9 920.0,300.0"/>
+<rect x="700" y="114" width="18" height="5" fill="#38bdf8"/><text x="726" y="118" font-family="sans-serif" font-size="13" fill="#ede9fe">light rain — peak 33.9 m3/s</text>
+<polyline fill="none" stroke="#a78bfa" stroke-width="3" stroke-linejoin="round" points="80.0,300.1 115.0,283.6 150.0,257.2 185.0,237.6 220.0,228.2 255.0,227.3 290.0,232.3 325.0,240.3 360.0,249.6 395.0,258.7 430.0,267.0 465.0,274.2 500.0,280.2 535.0,285.0 570.0,288.7 605.0,291.7 640.0,293.9 675.0,295.6 710.0,296.8 745.0,297.8 780.0,298.4 815.0,298.9 850.0,299.3 885.0,299.5 920.0,299.7"/>
+<rect x="700" y="136" width="18" height="5" fill="#a78bfa"/><text x="726" y="140" font-family="sans-serif" font-size="13" fill="#ede9fe">storm — peak 42.4 m3/s</text>
+<polyline fill="none" stroke="#f472b6" stroke-width="3" stroke-linejoin="round" points="80.0,300.1 115.0,259.6 150.0,195.2 185.0,147.3 220.0,124.2 255.0,122.2 290.0,134.2 325.0,153.9 360.0,176.5 395.0,198.8 430.0,219.2 465.0,236.7 500.0,251.3 535.0,263.0 570.0,272.3 605.0,279.4 640.0,284.9 675.0,289.0 710.0,292.1 745.0,294.3 780.0,296.0 815.0,297.2 850.0,298.0 885.0,298.6 920.0,299.1"/>
+<rect x="700" y="158" width="18" height="5" fill="#f472b6"/><text x="726" y="162" font-family="sans-serif" font-size="13" fill="#ede9fe">extreme storm — peak 60.8 m3/s</text>
+<text x="80" y="524" font-family="sans-serif" font-size="11" fill="#7c74a3">Simplified educational model (Manning + SCS-style runoff) — not a substitute for official agencies or a hydrological study.</text>
+</svg>
